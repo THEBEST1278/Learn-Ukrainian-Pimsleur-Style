@@ -107,7 +107,7 @@
         if (!VOWELS.includes(l[0])) continue;
         // of two or more consonants, a sonorant (украї́н-ська), or a voiced one before a voiceless one
         // (від-по-ві́дь), stays with the syllable before; otherwise a syllable ends with its vowel
-        const m = out.length && cur.match(/^([вйлмнр]ь?|[бгґджз]ь?(?=[кпстфхцчшщ]))(?=[бвгґджзйклмнпрстфхцчшщ])/i);
+        const m = out.length && cur.match(/^[бвгґджзклмнпрстфхцчшщ]’/i) || out.length && cur.match(/^([вйлмнр]ь?|[бгґджз]ь?(?=[кпстфхцчшщ]))(?=[бвгґджзйклмнпрстфхцчшщ])/i);
         if (m) { out[out.length - 1] += m[0]; cur = cur.slice(m[0].length); }
         out.push(cur); cur = '';
       }
