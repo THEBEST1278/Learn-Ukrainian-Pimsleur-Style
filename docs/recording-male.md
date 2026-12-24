@@ -12,8 +12,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `443722d20b` | До́брий день! | Dóbry den'! | hello |  |
 | `bed0a16586` | Приві́т! | Pryvít! | hi (to a friend) |  |
-| `7170f8dc14` | Мене́ зва́ти Андрі́й. | Mené zváty Andríy. | my name is {Andriy/Olena} |  |
-| `85d9c6fd5c` | зва́ти Андрі́й. | zváty Andríy. | part of: my name is {Andriy/Olena} |  |
+| `7170f8dc14` | Мене́ зва́ти Андрі́й. | Mené zváty Andríy. | my name is Andriy |  |
+| `85d9c6fd5c` | зва́ти Андрі́й. | zváty Andríy. | part of: my name is Andriy |  |
 | `069c01d177` | Як вас зва́ти? | Yak vas zváty? | what's your name? (politely) |  |
 | `105156e2c5` | вас зва́ти? | vas zváty? | part of: what's your name? (politely) |  |
 | `d5d0552561` | Вас | Vas | example in the note for: what's your name? (politely) |  |
@@ -39,8 +39,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e5e0d7b649` | До́брий ве́чір! | Dóbry véchir! | good evening |  |
 | `fdde91ce62` | На добра́ніч! | Na dobránich! | good night |  |
 | `8345ca65c2` | Ніч | Nich | example in the note for: good night |  |
-| `14cec48d77` | До́брий день! Мене́ зва́ти Андрі́й. Як вас зва́ти? | Dóbry den'! Mené zváty Andríy. Yak vas zváty? | conversation: Hello! My name is {Andriy/Olena}. What's your name? |  |
-| `56d449b2da` | Мене́ зва́ти Тара́с. Ду́же приє́мно. | Mené zváty Tarás. Dúzhe pryyémno. | conversation: My name is {Taras/Oksana}. Nice to meet you. |  |
+| `14cec48d77` | До́брий день! Мене́ зва́ти Андрі́й. Як вас зва́ти? | Dóbry den'! Mené zváty Andríy. Yak vas zváty? | conversation: Hello! My name is Andriy. What's your name? |  |
+| `56d449b2da` | Мене́ зва́ти Тара́с. Ду́же приє́мно. | Mené zváty Tarás. Dúzhe pryyémno. | conversation: My name is Taras. Nice to meet you. |  |
 | `c4aa3203b8` | Ду́же приє́мно. Як спра́ви? | Dúzhe pryyémno. Yak správy? | conversation: Nice to meet you. How are you? |  |
 | `8a8d537227` | До́бре, дя́кую. А у вас? | Dóbre, dyákuyu. A u vas? | conversation: Fine, thank you. And you? |  |
 | `422de03c22` | Теж до́бре. До поба́чення! | Tezh dóbre. Do pobáchennya! | conversation: Fine too. Goodbye! |  |
@@ -814,7 +814,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `17d85ac55c` | є інтерне́т? | ye internét? | part of: is there internet here? |  |
 | `e4ce7612fe` | До́брий день! Мо́жна Окса́ну? | Dóbry den'! Mózhna Oksánu? | conversation: Hello! Can I speak to Oksana? |  |
 | `4e40a6e227` | А хто це гово́рить? | A khto tse hovóryt'? | conversation: And who is speaking? |  |
-| `35d74d13e2` | Це Андрі́й, з робо́ти. | Tse Andríy, z robóty. | conversation: It's {Andriy/Olena}, from work. |  |
+| `35d74d13e2` | Це Андрі́й, з робо́ти. | Tse Andríy, z robóty. | conversation: It's Andriy, from work. |  |
 | `88a5de5ae8` | Одну́ секу́нду. Ви́бачте, її́ нема́є вдо́ма. | Odnú sekúndu. Výbachte, yiyí nemáye vdóma. | conversation: One second. Sorry, she isn't at home. |  |
 | `0818649d0e` | До́бре, я зателефону́ю пізні́ше. | Dóbre, ya zatelefonúyu pizníshe. | conversation: OK, I'll call later. |  |
 
