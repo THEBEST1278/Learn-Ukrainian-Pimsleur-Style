@@ -960,3 +960,33 @@ return {
   "її́": L("her, hers", ["her", "she"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "ви́бач": { en: "sorry (to a friend)", match: ["sorry"] },
+  "запі́знююся": { en: "I'm late", match: ["i'm late"] },
+  "си́льний": { en: "strong, heavy (rain)", match: [] },
+  "піди́": { en: "go!", match: ["go"] },
+  "нам": { en: "to us (we need)", match: [] },
+  "потрі́бні": { en: "are needed", match: [] },
+  "молоко́": { en: "milk", match: ["milk"] },
+  "я́йця": { en: "eggs", match: ["eggs"] },
+  "купу́й": { en: "buy (не купу́й: don't buy)", match: ["buy"] },
+  "за́надто": { en: "too (much)", match: ["too"] },
+  "уве́чері": { en: "in the evening", match: ["evening"] },
+  "упе́рше": { en: "for the first time", match: ["first", "time"] },
+  "ходи́ла": { en: "(she) went", match: ["went"] },
+  "ї́жа": { en: "food", match: ["food"] },
+  "смачна́": { en: "tasty", match: [] },
+  "со́нечко": { en: "sunshine; darling, dear", match: ["dear"] },
+  "ка́же": { en: "(he, she) says", match: ["says"] },
+  "пий": { en: "drink!", match: ["drink"] },
+  "спи": { en: "sleep!", match: ["sleep"] },
+  "йди́": { en: "go (не йди́: don't go)", match: ["go"] },
+  "робо́ту": { en: "(to) work", match: ["work"] },
+  "оду́жуй": { en: "get well!", match: ["get well"] },
+  "пішла́": { en: "(she) went", match: ["went"] },
+  "сказа́ла": { en: "(she) said", match: ["said"] },
+  "хвилюва́лася": { en: "(she) was worried", match: ["was", "worried"] },
+  "сказа́в": { en: "(he) said", match: ["said"] },
+});

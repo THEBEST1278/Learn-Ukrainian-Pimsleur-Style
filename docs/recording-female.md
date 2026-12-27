@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1240 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1272 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1435,3 +1435,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2e607fa653` | м’яки́й знак | myaký znak | name of Ь ь (letter) |  |
 | `3c70c8a33d` | сіль | sil' | example for Ь ь: salt |  |
 | `d9ca34532b` | апостро́ф | apostróf | name of ’ (letter) |  |
+
+## Short texts
+
+| File name | Ukrainian | Guide | Meaning | Recorded |
+|---|---|---|---|---|
+| `514cf46f0b` | сього́дні зачи́нено | s'ohódni zachýneno | Signs in town: Closed today |  |
+| `4c421ceb72` | ви́хід | výkhid | Signs in town: Exit |  |
+| `8102b2faff` | туале́т | tualét | Signs in town: Toilet |  |
+| `4a612de1fd` | апте́ка | aptéka | Signs in town: Pharmacy |  |
+| `4bef5709fa` | до́брий день! мене́ зва́ти Оле́на. | dóbry den'! mené zváty Oléna. | Olena introduces herself: Hello! My name is Olena. |  |
+| `848b574f18` | я живу́ в Ки́єві. | ya zhyvú v Kýyevi. | Olena introduces herself: I live in Kyiv. |  |
+| `8afa71665d` | мені́ три́дцять, і я вчи́телька. | mení trýdtsyat', i ya vchýtel'ka. | Olena introduces herself: I'm thirty, and I'm a teacher. |  |
+| `bea0278c90` | я одру́жена, і в ме́не дво́є діте́й. | ya odrúzhena, i v méne dvóye ditéy. | Olena introduces herself: I'm married and I have two children. |  |
+| `1cca3f3a61` | я люблю́ му́зику. | ya lyublyú múzyku. | Olena introduces herself: I like music. |  |
+| `8b6c03092e` | піди́ на база́р, будь ла́ска. | pidý na bazár, bud' láska. | A shopping list: Please go to the market. |  |
+| `907e5df08d` | нам потрі́бні хліб, молоко́ та я́йця. | nam potríbni khlib, molokó ta yáytsya. | A shopping list: We need bread, milk and eggs. |  |
+| `b05a6881d4` | і кілогра́м помідо́рів. | i kilohrám pomidóriv. | A shopping list: And a kilo of tomatoes. |  |
+| `deab7aa3c0` | не купу́й ри́бу: це за́надто до́рого. | ne kupúy rýbu: tse zánadto dóroho. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `e7dc603ad1` | дя́кую! поба́чимось уве́чері. | dyákuyu! pobáchymos' uvécheri. | A shopping list: Thank you! See you this evening. |  |
+| `82bd0672e3` | приві́т! я за́раз у Льво́ві. | pryvít! ya záraz u L'vóvi. | A message from Lviv: Hi! I'm in Lviv now. |  |
+| `7e10228d96` | я тут упе́рше, і тут ду́же га́рно. | ya tut upérshe, i tut dúzhe hárno. | A message from Lviv: This is my first time here, and it's very beautiful. |  |
+| `bcbc583e82` | вчо́ра я ходи́ла в музе́й. | vchóra ya khodýla v muzéy. | A message from Lviv: Yesterday I went to the museum. |  |
+| `85237a8b15` | ї́жа ду́же смачна́, і це де́шево. | yízha dúzhe smachná, i tse déshevo. | A message from Lviv: The food is very good, and it's cheap. |  |
+| `00f59d5c77` | за́втра бу́де дощ, тому́ я залишу́ся в готе́лі. | závtra búde doshch, tomú ya zalyshúsya v hotéli. | A message from Lviv: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `2dc5ffcb9f` | я суму́ю за тобо́ю! | ya sumúyu za tobóyu! | A message from Lviv: I miss you! |  |
+| `93dc137c06` | приві́т, со́нечко! як ти сього́дні? | pryvít, sónechko! yak ty s'ohódni? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `2e719c5601` | ма́ма ка́же, що в те́бе температу́ра. | máma kázhe, shcho v tébe temperatúra. | A message from Grandma: Your mum says you have a fever. |  |
+| `a4c5cfb396` | пий чай і бага́то спи. | py chay i baháto spy. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `781a48db5a` | не йди́ за́втра на робо́ту. | ne ydy závtra na robótu. | A message from Grandma: Don't go to work tomorrow. |  |
+| `1f71f3f851` | я молю́ся за те́бе. | ya molyúsya za tébe. | A message from Grandma: I'm praying for you. |  |
+| `3b4a0bdea5` | оду́жуй! хай тебе́ Бог благослови́ть! | odúzhuy! khay tebé Boh blahoslovýt'! | A message from Grandma: Get well soon. God bless you! |  |
+| `68367b1ed9` | одного́ дня Окса́на пішла́ на база́р. | odnohó dnya Oksána pishlá na bazár. | The lost wallet: One day Oksana went to the market. |  |
+| `a73e9c4853` | ра́птом вона́ сказа́ла: "де мій гамане́ць?" | ráptom voná skazála: "de miy hamanéts'?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `b9ca4dd389` | вона́ ду́же хвилюва́лася. | voná dúzhe khvylyuválasya. | The lost wallet: She was very worried. |  |
+| `46f2d79413` | чолові́к сказа́в: "це ваш гамане́ць?" | cholovík skazáv: "tse vash hamanéts'?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1a82e056b5` | "так! дя́кую!" сказа́ла Окса́на. | "tak! dyákuyu!" skazála Oksána. | The lost wallet: “Yes! Thank you!” said Oksana. |  |
+| `6e3281bd98` | наре́шті вона́ була́ щасли́ва. "сла́ва Бо́гу!" | naréshti voná bulá shchaslýva. "sláva Bóhu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1240 recorded so far.
+For a man: these are the forms a man says. 0 of 1255 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1435,3 +1435,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2e607fa653` | м’яки́й знак | myaký znak | name of Ь ь (letter) |  |
 | `3c70c8a33d` | сіль | sil' | example for Ь ь: salt |  |
 | `d9ca34532b` | апостро́ф | apostróf | name of ’ (letter) |  |
+
+## Short texts
+
+| File name | Ukrainian | Guide | Meaning | Recorded |
+|---|---|---|---|---|
+| `514cf46f0b` | сього́дні зачи́нено | s'ohódni zachýneno | Signs in town: Closed today |  |
+| `4c421ceb72` | ви́хід | výkhid | Signs in town: Exit |  |
+| `8102b2faff` | туале́т | tualét | Signs in town: Toilet |  |
+| `4a612de1fd` | апте́ка | aptéka | Signs in town: Pharmacy |  |
+| `74a8706b27` | приві́т! ви́бач, я запі́знююся. | pryvít! výbach, ya zapíznyuyusya. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `f523c50362` | йде си́льний дощ. | yde sýl'ny doshch. | A friend who's late: It's raining a lot. |  |
+| `f2de33c41a` | я в авто́бусі. | ya v avtóbusi. | A friend who's late: I'm on the bus. |  |
+| `cbac91128d` | я бу́ду в кафе́ че́рез де́сять хвили́н. | ya búdu v kafé chérez désyat' khvylýn. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `77c50b1234` | я ду́же голо́дний! поба́чимось! | ya dúzhe holódny! pobáchymos'! | A friend who's late: I'm very hungry! See you soon! |  |
+| `68367b1ed9` | одного́ дня Окса́на пішла́ на база́р. | odnohó dnya Oksána pishlá na bazár. | The lost wallet: One day Oksana went to the market. |  |
+| `a73e9c4853` | ра́птом вона́ сказа́ла: "де мій гамане́ць?" | ráptom voná skazála: "de miy hamanéts'?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `b9ca4dd389` | вона́ ду́же хвилюва́лася. | voná dúzhe khvylyuválasya. | The lost wallet: She was very worried. |  |
+| `46f2d79413` | чолові́к сказа́в: "це ваш гамане́ць?" | cholovík skazáv: "tse vash hamanéts'?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1a82e056b5` | "так! дя́кую!" сказа́ла Окса́на. | "tak! dyákuyu!" skazála Oksána. | The lost wallet: “Yes! Thank you!” said Oksana. |  |
+| `6e3281bd98` | наре́шті вона́ була́ щасли́ва. "сла́ва Бо́гу!" | naréshti voná bulá shchaslýva. "sláva Bóhu!" | The lost wallet: In the end she was happy. “Thank God!” |  |
